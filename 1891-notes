@@ -1,0 +1,1 @@
+The estimated/measured/stale distinction was previously handled by three separate inline ternaries across four screens. This PR extracts a shared ApplianceConfidence enum and a ConfidenceBadge component, making future AP-202 badge work a one-line change per row rather than a find-and-replace across the codebase. No user-visible changes. Part of groundwork for AP-202.
